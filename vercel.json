@@ -1,11 +1,21 @@
 {
-  "buildCommand": "echo 'Static v12 \u2014 no CSS build'",
+  "buildCommand": "echo 'Static v12 — no CSS build'",
   "outputDirectory": ".",
   "trailingSlash": true,
   "redirects": [
     {
       "source": "/index.html",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/revisio-digital",
+      "destination": "/posicionament-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/revisio-digital/",
+      "destination": "/posicionament-seo/",
       "permanent": true
     },
     {
