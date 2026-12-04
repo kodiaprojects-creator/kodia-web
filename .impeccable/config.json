@@ -56,6 +56,17 @@
         ],
         "createdAt": "2026-11-19T14:12:07.381Z",
         "reason": "Agent: site-wide page-hero numbered eyebrow pattern"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "blog/index.html",
+          "blog/pressupost-pagina-web/index.html",
+          "disseny-web/index.html"
+        ],
+        "createdAt": "2026-12-04T11:40:00.000Z",
+        "reason": "Agent: existing page-hero eyebrow is the site pattern; article work does not redesign it"
       }
     ]
   }
