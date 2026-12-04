@@ -385,3 +385,4 @@ body[data-page="contact"] .form-success{max-width:560px;padding:28px 0;border-to
 body[data-page="contact"] .form-success h3{font-size:clamp(28px,4vw,42px);margin:0 0 12px;max-width:16ch}
 body[data-page="contact"] .form-success p{color:var(--muted);margin:0;max-width:48ch}
 
+.hero .hero-title .eyebrow{display:block;margin:0 0 18px;max-width:none;padding:0;font:400 11px/1.5 "Courier New",monospace;letter-spacing:.09em;text-transform:uppercase;color:#f7f7f2}
